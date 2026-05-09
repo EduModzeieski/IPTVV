@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Eduardo</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+  <a class="voltar" href="index.html">← Voltar</a>
+
+  <h1>Eduardo</h1>
+
+  <div class="dashboard">
+    <div class="card">
+      <h3>Clientes</h3>
+      <p id="totalClientes">0</p>
+    </div>
+
+    <div class="card">
+      <h3>Ativos</h3>
+      <p id="clientesAtivos">0</p>
+    </div>
+
+    <div class="card">
+      <h3>Vencidos</h3>
+      <p id="clientesVencidos">0</p>
+    </div>
+
+    <div class="card">
+      <h3>Lucro</h3>
+      <p id="lucroTotal">R$0</p>
+    </div>
+  </div>
+
+  <div class="formulario">
+    <input type="text" id="nome" placeholder="Nome do cliente">
+    <input type="number" id="valor" placeholder="Valor" value="30">
+    <input type="datetime-local" id="vencimento">
+    <button onclick="adicionarCliente('revendedor1')">Adicionar</button>
+  </div>
+
+  <input type="text" id="pesquisa" placeholder="🔍 Pesquisar cliente..." onkeyup="pesquisarCliente()">
+
+  <table>
+    <thead>
+      <tr>
+        <th>Usuário</th>
+        <th>Valor</th>
+        <th>Lucro</th>
+        <th>Data de Validade</th>
+        <th>Status</th>
+        <th>Ações</th>
+      </tr>
+    </thead>
+
+    <tbody id="listaClientes"></tbody>
+  </table>
+</div>
+
+<script src="script.js"></script>
+<script>
+  carregarRevendedor("revendedor1");
+</script>
+
+</body>
+</html>
